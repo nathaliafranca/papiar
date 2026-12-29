@@ -1,0 +1,11 @@
+{
+  "name": "papiar",
+  "owner": { "name": "Nathalia França" },
+  "plugins": [
+    {
+      "name": "papiar",
+      "source": "./plugins/papiar",
+      "description": "Skills de conversa para agentes de voz e texto, em português do Brasil"
+    }
+  ]
+}
