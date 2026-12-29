@@ -1,5 +1,6 @@
 {
   "name": "papiar",
+  "description": "Skills de conversa para agentes de voz e texto, em português do Brasil",
   "owner": { "name": "Nathalia França" },
   "plugins": [
     {
