@@ -28,3 +28,7 @@ Depois, chame pelo nome, por exemplo `/papiar:auditar-prompt`. Cada skill é uma
 ## Em que pé está
 
 Versão inicial. As regras de pronúncia e de tom ainda não foram testadas ouvindo uma voz sintética, e as skills não foram validadas com um bot em conversa. Os exemplos usam a Brisa Fibra, empresa fictícia.
+
+## Licença
+
+[MIT](LICENSE).
